@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Vyshnavi | Professional Portfolio
+</title>
+
+
+<meta name="description"
+content="Professional portfolio website showcasing skills, projects and resume">
+
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:white;
+}
+
+
+/* NAVBAR */
+
+
+nav{
+
+height:70px;
+
+background:rgba(15,23,42,0.85);
+
+backdrop-filter:blur(10px);
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+position:sticky;
+
+top:0;
+
+z-index:10;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+}
+
+
+nav h2{
+
+color:#38bdf8;
+
+font-size:28px;
+
+}
+
+
+nav a{
+
+color:#e2e8f0;
+
+text-decoration:none;
+
+margin:15px;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+
+nav a:hover{
+
+color:#38bdf8;
+
+}
+
+
+/* HERO */
+
+
+.hero{
+
+height:90vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+background:
+
+linear-gradient(
+135deg,
+#f8fafc,
+#dbeafe,
+#ede9fe
+);
+
+color:#111827;
+
+}
+
+
+.hero img{
+
+width:190px;
+
+height:190px;
+
+border-radius:50%;
+
+border:6px solid white;
+
+object-fit:cover;
+
+margin-bottom:35px;
+
+box-shadow:
+0 0 30px rgba(37,99,235,0.5);
+
+}
+
+
+
+.hero h1{
+
+font-size:55px;
+
+font-weight:700;
+
+margin-bottom:15px;
+
+}
+
+
+
+.hero h2{
+
+font-size:22px;
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+
+
+
+.hero p{
+
+font-size:18px;
+
+max-width:800px;
+
+line-height:1.8;
+
+color:#64748b;
+
+}
+
+
+
+.social{
+
+margin-top:30px;
+
+}
+
+
+
+.social a{
+
+color:#2563eb;
+
+font-size:18px;
+
+font-weight:bold;
+
+text-decoration:none;
+
+margin:15px;
+
+}
+
+
+
+.hero button{
+
+margin-top:35px;
+
+padding:14px 35px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+font-size:17px;
+
+cursor:pointer;
+
+}
+
+
+
+
+
+
+section{
+
+padding:70px 10%;
+
+text-align:center;
+
+
+}
+
+
+
+section h1{
+
+font-size:35px;
+
+margin-bottom:30px;
+
+}
+
+/* ABOUT SECTION */
+
+#about{
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#e0f2fe
+);
+
+color:#1f2937;
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+
+#about h1{
+
+font-size:45px;
+
+margin-bottom:30px;
+
+color:#111827;
+
+}
+
+
+#about p{
+
+max-width:850px;
+
+margin:20px auto;
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#475569;
+
+}
+
+
+
+
+/* SKILLS */
+
+#skills{
+
+background:
+
+linear-gradient(
+135deg,
+#eef2ff,
+#f8fafc
+);
+
+color:#111827;
+
+padding:80px 10%;
+
+}
+
+
+#skills h1{
+
+font-size:45px;
+
+margin-bottom:50px;
+
+}
+
+
+
+.skills{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.skill{
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#dbeafe
+);
+
+
+color:#111827;
+
+padding:25px;
+
+width:150px;
+
+border-radius:20px;
+
+font-size:18px;
+
+font-weight:bold;
+
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,0.12);
+
+
+transition:.3s;
+
+}
+
+
+.skill:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+
+0 15px 30px rgba(37,99,235,0.3);
+
+}
+
+
+/* PROJECTS */
+
+
+#projects{
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#f1f5f9
+);
+
+color:#111827;
+
+padding:80px 10%;
+
+}
+
+#projects h1{
+
+font-size:45px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.project-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.project{
+
+
+background:
+
+rgba(255,255,255,0.8);
+
+
+backdrop-filter:blur(10px);
+
+
+padding:30px;
+
+border-radius:25px;
+
+width:350px;
+
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,0.15);
+
+
+transition:.3s;
+
+}
+
+
+.project:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+.project h2{
+
+font-size:25px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.project p{
+
+font-size:16px;
+
+line-height:1.7;
+
+color:#475569;
+
+}
+
+
+
+.tech{
+
+margin-top:15px;
+
+font-weight:bold;
+
+color:#2563eb;
+
+}
+
+
+
+/* RESUME */
+
+
+.resume{
+
+background:#ffffff;
+
+color:#111827;
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+
+
+.resume h1{
+
+font-size:45px;
+
+margin-bottom:25px;
+
+}
+
+
+
+.resume p{
+
+font-size:18px;
+
+color:#475569;
+
+}
+
+
+
+.resume button{
+
+padding:15px 35px;
+
+margin:15px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+
+
+.resume button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+
+
+/* CONTACT */
+
+
+#contact{
+
+background:
+
+linear-gradient(
+135deg,
+#dbeafe,
+#ede9fe
+);
+
+color:#111827;
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+
+
+#contact h1{
+
+font-size:45px;
+
+margin-bottom:40px;
+
+}
+
+
+
+form{
+
+max-width:600px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+
+
+input,textarea{
+
+width:100%;
+
+padding:15px;
+
+border:1px solid #d1d5db;
+
+border-radius:8px;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+
+
+textarea{
+
+height:130px;
+
+resize:none;
+
+}
+
+
+
+form button{
+
+width:100%;
+
+padding:15px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+
+
+form button:hover{
+
+background:#1d4ed8;
+
+}
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#020617;
+
+color:#cbd5e1;
+
+height:60px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:14px;
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:700px){
+
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+
+
+nav{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px;
+
+}
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+
+<nav>
+
+
+<h2>
+Naga Vyshnavi
+</h2>
+
+
+<div>
+
+<a href="#home">
+Home
+</a>
+
+<a href="#about">
+About
+</a>
+
+
+<a href="#skills">
+Skills
+</a>
+
+
+<a href="#projects">
+Projects
+</a>
+
+
+<a href="#contact">
+Contact
+</a>
+
+
+</div>
+
+
+</nav>
+
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+
+<img src="vyshnavi.jpg.jpeg" alt="Vyshnavi Profile">
+
+
+<h1>
+Hi, I'm Naga Vyshnavi 👋
+</h1>
+
+
+
+<h2>
+Full Stack Developer | React Enthusiast | Tech Learner
+</h2>
+
+
+
+<p>
+
+Aspiring Full Stack Web Developer passionate about building responsive,
+user-friendly <br>web applications using modern technologies. Currently pursuing
+B.Tech and continuously <br>improving my skills through projects, internships,
+and hands-on learning.
+
+</p><br>
+
+
+
+
+<div class="social">
+
+
+<a href="https://github.com/mnvyshnavi2006-cmd" target="_blank">
+GitHub
+</a>
+
+
+
+<a href="https://www.linkedin.com/in/megavath-naga-vyshnavi-777012345"
+target="_blank">
+LinkedIn
+</a>
+
+
+
+<a href="mailto:mnvyshnavi2006@gmail.com">
+Email
+</a>
+
+
+
+</div><br>
+
+
+
+
+<a href="#projects">
+
+<button>
+
+View Projects
+
+</button>
+
+</a>
+
+
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+
+<h1>
+About Me
+</h1>
+
+
+<p>
+
+Hello! I'm Vyshnavi, a B.Tech student and aspiring Full Stack Web Developer.
+I am <br>passionate about technology, problem-solving, and building applications
+that create<br> real-world impact.
+
+</p><br>
+
+
+<p>
+
+Currently, I am improving my skills in HTML, CSS, JavaScript, React, Java,
+Python, Git, and modern web<br> development practices.
+My goal is to become a skilled software engineer and contribute to<br> innovative
+projects.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- SKILLS -->
+
+
+<section id="skills">
+
+
+<h1>
+My Skills
+</h1>
+
+
+
+<div class="skills">
+
+
+<div class="skill">
+HTML
+</div>
+
+
+<div class="skill">
+CSS
+</div>
+
+
+<div class="skill">
+JavaScript
+</div>
+
+
+<div class="skill">
+React
+</div>
+
+
+<div class="skill">
+Node.js
+</div>
+
+
+<div class="skill">
+Git
+</div>
+
+
+<div class="skill">
+GitHub
+</div>
+
+
+<div class="skill">
+C
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- PROJECTS -->
+
+
+<section id="projects">
+
+
+<h1>
+Projects
+</h1>
+
+
+
+<div class="project-container">
+
+
+
+<div class="project">
+
+
+<h2>
+QuizMaster
+</h2>
+
+
+<p>
+
+An interactive quiz application developed using
+HTML, CSS and JavaScript. It provides a simple
+and user-friendly quiz experience.
+
+</p>
+
+
+<p class="tech">
+
+HTML | CSS | JavaScript
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="project">
+
+
+<h2>
+Personal Portfolio Website
+</h2>
+
+
+<p>
+
+A professional portfolio website built with React.js
+to showcase my skills, projects, and achievements.
+
+</p>
+
+
+<p class="tech">
+
+React.js | CSS | JavaScript
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="project">
+
+
+<h2>
+Future Interns Portfolio Project
+</h2>
+
+
+<p>
+
+Developed a responsive portfolio website using
+React.js as part of the Future Interns Full Stack
+Web Development Internship.
+
+</p>
+
+
+<p class="tech">
+
+React.js | Vite | GitHub
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+<!-- RESUME -->
+
+
+<section class="resume" id="resume">
+
+<h1>
+Resume
+</h1>
+
+
+<p>
+Here you can view and download my complete resume
+including education, skills, certifications and projects.
+</p>
+
+
+<br>
+
+
+<a href="resume.pdf" target="_blank">
+<button>
+View My Resume
+</button>
+</a>
+
+
+<a href="resume.pdf" download>
+<button>
+Download Resume
+</button>
+</a>
+</section>
+<!-- CONTACT -->
+
+
+<section id="contact">
+
+
+<h1>
+Contact Me
+</h1>
+
+
+<form onsubmit="sendMessage(event)">
+
+
+
+<input 
+type="text"
+placeholder="Your Name"
+required><br>
+
+
+
+<input 
+type="email"
+placeholder="Your Email"
+required>
+
+
+
+<textarea
+placeholder="Your Message">
+</textarea>
+
+
+
+<button>
+
+Send Message
+
+</button>
+
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Vyshnavi Portfolio | Built with React.js
+</p>
+
+</footer>
+
+
+
+<script>
+
+function sendMessage(e){
+
+e.preventDefault();
+
+alert("Message sent successfully!");
+
+}
+
+</script>
+
+
+
+</body>
+
+</html>
+
+
+
+
